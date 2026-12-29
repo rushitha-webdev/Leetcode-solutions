@@ -28,3 +28,11 @@ Continuously solving problems and updating this repository as I learn new concep
 ---
 
 *Learning, practicing, and improving one problem at a time!* 🚀
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+|  |
+| ------- |
+| [0177-nth-highest-salary](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0177-nth-highest-salary) |
+<!---LeetCode Topics End-->

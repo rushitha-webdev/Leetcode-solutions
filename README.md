@@ -21,6 +21,7 @@ I'm using this repository to improve my problem-solving skills, strengthen my un
 - Hashing
 - Two Pointers
 - Other DSA concepts
+- DataBases
 
 ## 📈 Progress
 Continuously solving problems and updating this repository as I learn new concepts.

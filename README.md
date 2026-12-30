@@ -36,4 +36,5 @@ Continuously solving problems and updating this repository as I learn new concep
 |  |
 | ------- |
 | [0177-nth-highest-salary](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0177-nth-highest-salary) |
+| [0183-customers-who-never-order](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0183-customers-who-never-order) |
 <!---LeetCode Topics End-->

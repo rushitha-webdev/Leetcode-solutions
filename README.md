@@ -37,4 +37,16 @@ Continuously solving problems and updating this repository as I learn new concep
 | ------- |
 | [0177-nth-highest-salary](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0177-nth-highest-salary) |
 | [0183-customers-who-never-order](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0183-customers-who-never-order) |
+## Array
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0011-container-with-most-water) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->

@@ -52,9 +52,18 @@ Continuously solving problems and updating this repository as I learn new concep
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0069-sqrtx) |
 | [0278-first-bad-version](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0278-first-bad-version) |
 ## Interactive
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0278-first-bad-version) |
+## Math
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->

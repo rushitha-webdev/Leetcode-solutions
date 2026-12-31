@@ -49,4 +49,12 @@ Continuously solving problems and updating this repository as I learn new concep
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0011-container-with-most-water) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->

@@ -41,6 +41,7 @@ Continuously solving problems and updating this repository as I learn new concep
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -53,6 +54,7 @@ Continuously solving problems and updating this repository as I learn new concep
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0069-sqrtx) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0278-first-bad-version](https://github.com/rushitha-webdev/Leetcode-solutions/tree/master/0278-first-bad-version) |
 ## Interactive
 |  |
